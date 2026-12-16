@@ -10,4 +10,12 @@ def about(request):
     return HttpResponse("This is the About Page of the Blog.")
 
 
+def post_detail(request, post_id):
+    return HttpResponse(f"This is the detail view for post with ID: {post_id}")
+
+def user_profile(request, username):
+    return HttpResponse(f"This is the profile page for user: {username}")
+
+
+
 
