@@ -9,6 +9,8 @@ def home(request):
 def about(request):
     return HttpResponse("This is the About Page of the Blog.")
 
+def year_archive(request, year):
+    return HttpResponse(f"This is the archive for {year}.")
 
 def post_detail(request, post_id):
     return HttpResponse(f"This is the detail view for post with ID: {post_id}")
