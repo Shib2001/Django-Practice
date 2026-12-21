@@ -38,7 +38,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'blog', #Added blog app to the list of installed apps
-    'shop' #Added shop app to the list of installed apps
+    'shop', #Added shop app to the list of installed apps
+    'todo' #Added todo app to the list of installed apps
 ]
 
 MIDDLEWARE = [
